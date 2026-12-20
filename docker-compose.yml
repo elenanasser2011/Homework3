@@ -1,0 +1,7 @@
+
+services:
+  book-api:
+    build: .
+    container_name: homework3-book-api
+    ports:
+      - "8080:8080"
