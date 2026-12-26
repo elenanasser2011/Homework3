@@ -98,3 +98,13 @@ Data is not persisted after application restart.
 ## GitHub Repository
 
 [Homework 3 - Book Management API](https://github.com/elenanasser2011/Homework3)
+
+## Team
+
+| Full Name | Student ID | GitHub Username |
+|---|---|---|
+| عبدالله عرفان عكاشة | 1720073401 | abdakashah@gmail.com |
+| ايلينا زهير ناصر | 1721145070 |(https://github.com/elenanasser2011) |
+| ميرا رياض ركاب | 1722204153 | rkmira077@gmail.com |
+| رند انور الحرفوش | 1720041639 | randalharfoush@gmail.com |
+| اسامة عماد الهبو | 1720041881 | osama-habo@gmail.com |
